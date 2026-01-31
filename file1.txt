@@ -1,0 +1,6 @@
+#!/bin/bash
+echo "checking the system health"
+echo "check the current time"
+date
+uptime
+df -h
