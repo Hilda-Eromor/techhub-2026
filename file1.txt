@@ -4,3 +4,4 @@ echo "check the current time"
 date
 uptime
 df -h
+stage="health"
